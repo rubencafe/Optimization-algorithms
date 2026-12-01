@@ -2,27 +2,60 @@
 
 *Melhoria de Modelos de Aprendizagem Automática com Técnicas de Inteligência Artificial*
 
-Experimental code for the master's thesis.
+Experimental code for the master's thesis. The full text of the thesis is in
+[`thesis/isel_master_thesis.pdf`](thesis/isel_master_thesis.pdf).
 
 | | |
 |---|---|
 | **Author** | Ruben Café |
 | **Programme** | Master's in Informatics and Multimedia Engineering (MEIM) |
 | **Institution** | Instituto Superior de Engenharia de Lisboa (ISEL), Instituto Politécnico de Lisboa |
-| **Department** | Department of Electronics, Telecommunications and Computer Engineering (DEETC) |
+| **Department** | Department of Computer Science and Engineering (DEI) |
 | **Supervisors** | Nuno Leite, Artur Ferreira |
 | **Academic year** | 2025/2026 |
 
 ## Abstract
 
-The thesis studies optimization algorithms, with a focus on evolutionary
-machine learning (EML), to improve machine learning models through automated
-hyperparameter optimization (HPO) and neural architecture search (NAS). Four
-evolutionary and swarm metaheuristics, the Genetic Algorithm (GA),
+As Machine Learning (ML) models become more sophisticated, the number of
+hyperparameters to be adjusted increases substantially, making traditional
+optimization strategies inadequate. This dissertation investigates the
+application of optimization algorithms, with a particular focus on
+Evolutionary Machine Learning (EML), to improve the performance of ML models
+through automated Hyperparameter Optimization (HPO).
+
+Four evolutionary and swarm metaheuristics, the Genetic Algorithm (GA),
 Self-Adaptive Differential Evolution (SADE), Adaptive Inertia Weight Particle
-Swarm Optimization (AIW-PSO) and Grey Wolf Optimization (GWO), are compared
+Swarm Optimization (AIW-PSO) and Grey Wolf Optimization (GWO), were compared
 against Bayesian Optimization (BO) in two studies, under identical budgets and
-seeds:
+seeds. The first study addresses HPO of a fixed convolutional template on
+MNIST and CIFAR-10. The second addresses Neural Architecture Search (NAS) on
+NAS-Bench-201 (CIFAR-10, CIFAR-100, and ImageNet16-120), with an
+accuracy-only, a cost-aware and a native multi-objective formulation, for
+which Non-dominated Sorting Genetic Algorithm II (NSGA-II), Generalized
+Differential Evolution 3 (GDE3) and Bayesian q-Expected Hypervolume
+Improvement (qEHVI) were additionally employed.
+
+No single optimizer wins outright: GWO leads the first study, SADE is never
+worse than second across the three datasets of the second, and GDE3 becomes
+the strongest once computational cost is made an explicit objective. In both
+studies the search is guided by validation accuracy and the result is
+evaluated on the test split. In the first, even after a single epoch of
+training, validation ordered the configurations much as the test split did
+after full training. On ImageNet16-120, by contrast, the method with the
+highest validation accuracy ranked only fourth of five on the test split.
+
+A more capable optimizer amplifies whatever its objective encodes, including
+the part that does not generalize, so the criterion that guides the search can
+be trusted only after being checked outside the loop that was optimized.
+Self-adaptive formulations remained competitive throughout without any
+configuration step, a decisive advantage precisely where automated search is
+needed.
+
+**Keywords:** Artificial Intelligence; CIFAR-10; Evolutionary Algorithms;
+Evolutionary Machine Learning; ImageNet16-120; Hyperparameter Optimization;
+Machine Learning; Optimization Algorithms.
+
+## Studies
 
 1. **Study 1 — HPO:** optimization of 7 categorical hyperparameters of a CNN
    with a fixed template (648 configurations), on MNIST and CIFAR-10.
@@ -30,9 +63,18 @@ seeds:
    ImageNet16-120), with an accuracy-only, a cost-aware and a native
    multi-objective formulation, for which NSGA-II, GDE3 and qEHVI are added.
 
-**Keywords:** Evolutionary Algorithms; Evolutionary Machine Learning;
-Hyperparameter Optimization; Neural Architecture Search; Optimization
-Algorithms.
+## Publications
+
+Two papers, each with an oral presentation, resulted from this work, aligned
+with Study 1 and Study 2.
+
+- **National conference paper:** R. Café, N. Leite, A. Ferreira, *Improving
+  deep learning models with evolutionary algorithms*, Simpósio Nacional em
+  Informática, INForum, September 2026, Lisbon.
+- **International conference paper:** R. Café, N. Leite, A. Ferreira,
+  *Improving neural architecture search models with evolutionary algorithms*,
+  Innovative Perspectives on Computational Intelligence and Data Science
+  (INNOComp), November 2026, Lisbon, Portugal.
 
 ## Modules
 
