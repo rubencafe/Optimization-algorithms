@@ -9,10 +9,11 @@ Experimental code for the master's thesis. The full text of the thesis is in
 |---|---|
 | **Author** | Ruben Café |
 | **Programme** | Master's in Informatics and Multimedia Engineering (MEIM) |
-| **Institution** | Instituto Superior de Engenharia de Lisboa (ISEL), Instituto Politécnico de Lisboa |
+| **Institution** | Instituto Superior de Engenharia de Lisboa (ISEL), Universidade Politécnica de Lisboa |
 | **Department** | Department of Computer Science and Engineering (DEI) |
 | **Supervisors** | Nuno Leite, Artur Ferreira |
 | **Academic year** | 2025/2026 |
+| **Thesis defence** | 3 December 2026 |
 
 ## Abstract
 
@@ -74,7 +75,9 @@ with Study 1 and Study 2.
 - **International conference paper:** R. Café, N. Leite, A. Ferreira,
   *Improving neural architecture search models with evolutionary algorithms*,
   Innovative Perspectives on Computational Intelligence and Data Science
-  (INNOComp), November 2026, Lisbon, Portugal.
+  (INNOComp), November 2026, Lisbon, Portugal. J. Barata et al. (Eds.):
+  InnoComp 2026, CCIS 3266, pp. 107–126, 2027.
+  [doi:10.1007/978-3-032-46380-7_8](https://doi.org/10.1007/978-3-032-46380-7_8)
 
 ## Modules
 
